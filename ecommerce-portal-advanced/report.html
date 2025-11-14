@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><title>Report</title><link rel="stylesheet" href="style.css"></head>
+<body><header><img src="https://cdn-icons-png.flaticon.com/512/891/891407.png"><h2>E-Commerce Portal</h2></header>
+<nav><a href="index.html">Home</a><a href="products.html">Products</a></nav>
+<h1 style="text-align:center;">Report Summary</h1>
+<p style="text-align:center;">Wishlist Items: <span id="wishlistCount"></span></p>
+<p style="text-align:center;">Total Orders: <span id="ordersCount"></span></p>
+<script src="script.js"></script>
+<script>
+document.getElementById('wishlistCount').textContent=getWishlist().length;
+document.getElementById('ordersCount').textContent=getOrders().length;
+</script>
+<footer>©2025</footer></body></html>
